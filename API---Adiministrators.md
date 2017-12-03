@@ -1,21 +1,21 @@
 # Administrators
-* /administrators - Get a list of all administrators
-* /administrators - Create a administrator
+* `/administrators` - Get a list of all administrators
+* `/administrators` - Create a administrator
 
  Parameter   | Type          | Required
 ------------ | ------------- | ------------
-username | string | true
-fullname | string  | true
-teacher_ids | string  | false
+`username` | string | true
+`fullname` | string  | true
+`teacher_ids` | string  | false
            
-* /administrators/:id - Get single administrator by id
-* /administrators/:id - Update a administrator
+* `/administrators/:id` - Get single administrator by id
+* `/administrators/:id` - Update a administrator
 
  Parameter   | Type          | Required
 ------------ | ------------- | ------------
-username | string | true
-fullname | string  | true
-teacher_ids | string  | false
+`username` | string | true
+`fullname` | string  | true
+`teacher_ids` | string  | false
 
 * /administrators/:id - Delete a administrator
 * /administrators/:username/user - Get single administrator by username
