@@ -17,9 +17,9 @@
 `fullname` | string  | true
 `teacher_ids` | string  | false
 
-* /administrators/:id - Delete a administrator
-* /administrators/:username/user - Get single administrator by username
-* /administrators/:administrator_id/courses - Get full list of courses by administrator
-* /administrators/:administrator_id/reviews - Get full list of reviews by administrator
-* /administrators/:administrator_id/students - Get full list of students by administrator
-* /administrators/:administrator_id/teachers - Get full list of teachers by administrator
+* `/administrators/:id` - Delete a administrator
+* `/administrators/:username/user` - Get single administrator by username
+* `/administrators/:administrator_id/courses` - Get full list of courses by administrator
+* `/administrators/:administrator_id/reviews` - Get full list of reviews by administrator
+* `/administrators/:administrator_id/students` - Get full list of students by administrator
+* `/administrators/:administrator_id/teachers` - Get full list of teachers by administrator
