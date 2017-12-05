@@ -1,1 +1,0 @@
-![Test Coverage](https://github.com/rahulp94/gifs/blob/master/test_coverage.png)
