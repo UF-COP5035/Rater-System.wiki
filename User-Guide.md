@@ -48,3 +48,14 @@ If the user is a teacher, they are able to view their courses along with any rev
 
 
 [[https://github.com/rahulp94/gifs/blob/master/teacher_review_page.gif|alt=teacher_review_page.gif]]
+
+**Admin Properties**
+
+The administrator can view all the reviewed courses as well as create a new student to be added to the system.
+
+
+
+
+[[https://github.com/rahulp94/gifs/blob/master/admin_add_new_user.gif|alt=add.gif]]
+
+
