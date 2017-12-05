@@ -40,3 +40,11 @@ After the subject has been reviewed, it is updated to the existing reviewed list
 
 
 [[https://github.com/rahulp94/gifs/blob/master/updated_reviewed_courses.gif|alt=updated_reviewed_courses.gif]]
+
+**Teacher Review**
+
+If the user is a teacher, they are able to view their courses along with any review given by any student beforehand.
+
+
+
+[[https://github.com/rahulp94/gifs/blob/master/teacher_review_page.gif|alt=teacher_review_page.gif]]
